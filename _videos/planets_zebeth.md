@@ -49,4 +49,65 @@ regions:
         - {difficulty: Beginner, start_time: 0, video_id: k_WcxGatMW0}
         - {difficulty: Beginner, start_time: 0, video_id: xtNeqnfRrDQ}
         - {difficulty: Intermediate, start_time: 0, video_id: xpj3fpkDejQ}
+- key: Norfair
+  value:
+  - key: Bubble Wall
+    value:
+    - key: Door to Questionable Stairs
+      value:
+      - key: Pickup (Missile Tank)
+        value:
+        - {difficulty: Beginner, start_time: 0, video_id: OVvbbLT4axE}
+    - key: Pickup (Missile Tank)
+      value:
+      - key: Door to Questionable Stairs
+        value:
+        - {difficulty: Intermediate, start_time: 0, video_id: OVvbbLT4axE}
+  - key: Gumdrop Hall
+    value:
+    - key: Door to Bubble Atrium
+      value:
+      - key: Door to Lava Pier
+        value:
+        - {difficulty: Beginner, start_time: 0, video_id: R0V-1nmA-fg}
+  - key: Item Trial (Ice Beam)
+    value:
+    - key: Door to Bubble Tower
+      value:
+      - key: Door to Item Room (Ice Beam)
+        value:
+        - {difficulty: Advanced, start_time: 0, video_id: GipMU8Cnecg}
+    - key: Door to Item Room (Ice Beam)
+      value:
+      - key: Door to Bubble Tower
+        value:
+        - {difficulty: Beginner, start_time: 0, video_id: Zh0_NWxkUMM}
+- key: Ridley
+  value:
+  - key: Hall of Pillars
+    value:
+    - key: Door to Artificial Passage
+      value:
+      - key: Door to Block Room W
+        value:
+        - {difficulty: Intermediate, start_time: 0, video_id: mSuIy_bssuc}
+    - key: Door to Block Room W
+      value:
+      - key: Door to Artificial Passage
+        value:
+        - {difficulty: Intermediate, start_time: 0, video_id: Y2Sx2_mE7eA}
+  - key: Ridley Arena
+    value:
+    - key: Platform
+      value:
+      - key: Door to Lava Reliquary
+        value:
+        - {difficulty: Beginner, start_time: 0, video_id: CrQ2zxU9n5g}
+  - key: Tower of Doom
+    value:
+    - key: Door to Infinite Gauntlet
+      value:
+      - key: Door to Path of Reflection
+        value:
+        - {difficulty: Advanced, start_time: 0, video_id: nM_D8CVfknU}
 ---

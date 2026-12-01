@@ -3,7 +3,7 @@ game-id: yokus_island_express
 short-name: Yoku
 long-name: Yoku's Island Express
 randomize:
-- The 248 locations of the game's own randomizer
+- All 249 locations
 - Abilities, keys, quest items, trackers, wallet upgrades, Wickerlings and fruit
 need-to-play:
 - Yoku's Island Express for PC (GOG/Steam/Epic)
@@ -34,7 +34,15 @@ faq:
     village, below Rinri, once you have reached it. Your items, fruit and 
     collected locations are kept.
 - question: How is this different from the game's own randomizer?
-  answer: TODO
+  answer: The game's own randomizer is the base, with some additions. Tunguska 
+    rewards you for cleaning all six Sootlings, which adds one more location. 
+    When an NPC gives you an item, they mention its category rather than the 
+    item they would give in the original game. The Traitor Spirit quest is 
+    shortened to 5 drains instead of 50. A preset can require a number of lit 
+    beacons before the final boss. The pause menu gains 'Warp to Start' and 
+    'Warp to Village'. Some NPC lines that no longer fit a randomized game are 
+    fixed. A location can also hold Nothing, or in multiworld another player's 
+    item. The game's text is always in English.
 - question: How do I remove the mod?
   answer: Delete xinput9_1_0.dll and the open-yoku-rando folder from the game 
     folder. The game's own files are not changed.

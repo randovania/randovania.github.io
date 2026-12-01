@@ -59,12 +59,19 @@ regions:
       - key: Pickup (Power Bomb Tank)
         value:
         - {difficulty: Beginner, start_time: 0, video_id: gCCQn1jE08s}
+        - {difficulty: Intermediate, start_time: 0, video_id: qmrQ5h9-e44}
         - {difficulty: Expert, start_time: 0, video_id: DXiz4wBXVFY}
     - key: Door to Wide Beam Block Room (Lower)
       value:
       - key: Door to Wide Beam Block Room (Upper)
         value:
         - {difficulty: Intermediate, start_time: 0, video_id: bDwcjN4JTYQ}
+    - key: Tunnel to EMMI Zone Exit Northwest
+      value:
+      - key: Top Door
+        value:
+        - {difficulty: Intermediate, start_time: 0, video_id: 3mP_u6uZPJo}
+        - {difficulty: Intermediate, start_time: 0, video_id: Qjnwtx6dtTg}
     - key: Tunnel to EMMI Zone Exit South
       value:
       - key: Pickup (Power Bomb Tank)
@@ -310,6 +317,13 @@ regions:
       - key: Pickup (Power Bomb Tank)
         value:
         - {difficulty: Advanced, start_time: 0, video_id: mUBA4gKKygk}
+  - key: Green EMMI Introduction
+    value:
+    - key: Dock to Green EMMI Introduction Access
+      value:
+      - key: Event - Blob
+        value:
+        - {difficulty: Beginner, start_time: 0, video_id: ymjLP-g9pG0}
   - key: Teleport to Artaria (Blue)
     value:
     - key: Center Room
@@ -333,6 +347,13 @@ regions:
       - key: Tunnel to Double Obsydomithon Room
         value:
         - {difficulty: Intermediate, start_time: 0, video_id: j5l9mCXL-m8}
+  - key: Teleport to Artaria (Red)
+    value:
+    - key: Door to West Teleport Access
+      value:
+      - key: Door to Navigation Station Northwest
+        value:
+        - {difficulty: Intermediate, start_time: 0, video_id: n_BRsUMGCMI}
   - key: Teleport to Dairon
     value:
     - key: Tunnel to Diffusion Beam Room

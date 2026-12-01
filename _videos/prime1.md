@@ -932,11 +932,18 @@ regions:
         - {difficulty: Beginner, start_time: 0, video_id: 4CEDjoJf05g}
       - key: Middle-Left Rooftop
         value:
-        - {difficulty: Beginner, start_time: 0, video_id: b__DpiqBClE}
-        - {difficulty: Beginner, start_time: 0, video_id: _tAyGmcRUH0}
-        - {difficulty: Beginner, start_time: 0, video_id: 0welXKqaL84}
         - {difficulty: Beginner, start_time: 0, video_id: zmfRbFW7iTs}
         - {difficulty: Intermediate, start_time: 0, video_id: C34D7YoR89s}
+      - key: Stone Archway
+        value:
+        - {difficulty: Beginner, start_time: 0, video_id: nsSJPRNlIZ4}
+        - {difficulty: Beginner, start_time: 0, video_id: L1gcZrma8vs}
+        - {difficulty: Beginner, start_time: 0, video_id: K7E5wPSFYQE}
+        - {difficulty: Beginner, start_time: 0, video_id: cq_2ilR5Iow}
+        - {difficulty: Beginner, start_time: 9, video_id: K7E5wPSFYQE}
+        - {difficulty: Intermediate, start_time: 0, video_id: FAYeoF_btzc}
+        - {difficulty: Intermediate, start_time: 0, video_id: haNjA77ymjs}
+        - {difficulty: Intermediate, start_time: 7, video_id: L1gcZrma8vs}
         - {difficulty: Ludicrous, start_time: 0, video_id: aEXs3IcpLY0}
     - key: Middle-Left Rooftop
       value:
@@ -947,6 +954,12 @@ regions:
         value:
         - {difficulty: Beginner, start_time: 0, video_id: pdTiFz6aaBU}
         - {difficulty: Beginner, start_time: 0, video_id: 0eT32t8eA7c}
+    - key: Stone Archway
+      value:
+      - key: Middle-Left Rooftop
+        value:
+        - {difficulty: Beginner, start_time: 0, video_id: IQ6vui1U3VI}
+        - {difficulty: Beginner, start_time: 7, video_id: 0welXKqaL84}
   - key: Observatory
     value:
     - key: Door to Observatory Access

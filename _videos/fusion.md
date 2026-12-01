@@ -127,7 +127,7 @@ regions:
       value:
       - key: Beside Pickup
         value:
-        - {difficulty: Intermediate, start_time: 0, video_id: QAffTKp5seU}
+        - {difficulty: Beginner, start_time: 0, video_id: QAffTKp5seU}
   - key: Silo Scaffolding
     value:
     - key: Beside Pickup
@@ -214,7 +214,7 @@ regions:
       value:
       - key: Event - Charge Core-X
         value:
-        - {difficulty: Intermediate, start_time: 0, video_id: 4CYTUnKn_3E}
+        - {difficulty: Beginner, start_time: 0, video_id: 4CYTUnKn_3E}
     - key: Door to Charge Core Lower Access
       value:
       - key: Pickup (Energy Tank)
@@ -233,31 +233,42 @@ regions:
       value:
       - key: Door to Zebesian Zig
         value:
+        - {difficulty: Beginner, start_time: 0, video_id: ovdmde7pdCs}
         - {difficulty: Intermediate, start_time: 0, video_id: RF2_8Y0PaVQ}
     - key: Door to Zebesian Zig
       value:
       - key: Door to Lava Lake Annex
         value:
+        - {difficulty: Beginner, start_time: 0, video_id: Uw-KbaeJd8I}
         - {difficulty: Intermediate, start_time: 0, video_id: VFbTQoMI0uA}
       - key: Pickup (Missile Tank in Lava)
         value:
+        - {difficulty: Beginner, start_time: 0, video_id: dykEhsdnpA4}
         - {difficulty: Intermediate, start_time: 0, video_id: GUfsbWoRpzA}
       - key: Pickup (Missile Tank on Cliffside)
         value:
         - {difficulty: Beginner, start_time: 0, video_id: HyXBjdbLfDs}
     - key: Pickup (Missile Tank in Lava)
       value:
+      - key: Door to Lava Lake Annex
+        value:
+        - {difficulty: Beginner, start_time: 0, video_id: 4XMS8pSaODE}
+        - {difficulty: Intermediate, start_time: 0, video_id: 2o38W7lMwCc}
       - key: Door to Zebesian Zig
         value:
+        - {difficulty: Beginner, start_time: 14, video_id: dykEhsdnpA4}
         - {difficulty: Intermediate, start_time: 18, video_id: GUfsbWoRpzA}
     - key: Pickup (Missile Tank on Cliffside)
       value:
       - key: Door to Lava Lake Annex
         value:
+        - {difficulty: Beginner, start_time: 0, video_id: 0ik0A0k1Hho}
         - {difficulty: Intermediate, start_time: 0, video_id: TC4s0dx6lg4}
       - key: Door to Zebesian Zig
         value:
         - {difficulty: Beginner, start_time: 0, video_id: MCiLT2kbrJQ}
+        - {difficulty: Beginner, start_time: 0, video_id: n3Ai3gT2R_I}
+        - {difficulty: Intermediate, start_time: 0, video_id: aQH0qAHxh70}
   - key: Lava Lake Annex
     value:
     - key: Door to Entrance Lobby
@@ -685,7 +696,6 @@ regions:
       - key: Event - B.O.X.
         value:
         - {difficulty: Advanced, start_time: 0, video_id: ejVViu60J_o}
-        - {difficulty: Expert, start_time: 0, video_id: ejVViu60J_o}
   - key: Bob's Abode
     value:
     - key: Door to Checkpoint Crossing
@@ -778,7 +788,7 @@ regions:
       value:
       - key: Event - Wide Core-X
         value:
-        - {difficulty: Intermediate, start_time: 0, video_id: WdEd1majcTU}
+        - {difficulty: Beginner, start_time: 0, video_id: WdEd1majcTU}
   - key: Monkey Bars of Fire
     value:
     - key: Door to Entrance Lobby
@@ -1098,7 +1108,7 @@ regions:
       value:
       - key: Event - Serris
         value:
-        - {difficulty: Advanced, start_time: 0, video_id: 1M1GCCa4jc0}
+        - {difficulty: Intermediate, start_time: 0, video_id: 1M1GCCa4jc0}
 - key: Sector 5 (ARC)
   value:
   - key: Arctic Containment
@@ -1148,12 +1158,12 @@ regions:
       value:
       - key: Door to Nightmare Hub
         value:
-        - {difficulty: Intermediate, start_time: 0, video_id: ApteCyerZVo}
+        - {difficulty: Beginner, start_time: 0, video_id: ApteCyerZVo}
   - key: Flooded Airlock
     value:
     - key: Door to Zebesian Waters
       value:
-      - key: Area Transition to Sector 4 (AQA)
+      - key: Destroy middle Speed Blocks
         value:
         - {difficulty: Expert, start_time: 0, video_id: fN0Ko4V7X2s}
   - key: Flooded Tower
@@ -1471,7 +1481,8 @@ regions:
       value:
       - key: Event - Varia Core-X
         value:
-        - {difficulty: Ludicrous, start_time: 0, video_id: CfgKTcobo0s}
+        - {difficulty: Beginner, start_time: 0, video_id: CfgKTcobo0s}
+        - {difficulty: Ludicrous, start_time: 0, video_id: SBrWsD2O3sA}
   - key: Weapons Testing Grounds
     value:
     - key: Door to Warehouse Access
@@ -1511,6 +1522,11 @@ regions:
         - {difficulty: Advanced, start_time: 0, video_id: _HmPed89A7E}
   - key: X-B.O.X. Garage
     value:
+    - key: Door to X-B.O.X. Arena (Lower)
+      value:
+      - key: Door to X-B.O.X. Arena (Upper)
+        value:
+        - {difficulty: Intermediate, start_time: 0, video_id: chH6Rjb2ylo}
     - key: Door to X-B.O.X. Arena (Upper)
       value:
       - key: Pickup (Hidden Power Bomb Tank)
